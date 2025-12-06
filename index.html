@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Christoper Lasam | Space Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top" class="space-bg">
+  <header class="site-header">
+    <nav class="top-nav">
+      <div class="logo">CL</div>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#projects">Artefacts</a></li>
+        <li><a href="#hobbies">Interests</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero" id="home">
+      <div class="hero-text">
+        <p class="eyebrow">Web I: Client Development</p>
+        <h1>Christoper Lasam</h1>
+        <p class="lede">Exploring the edges of code, design, and creativity - one pixel at a time.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#projects">View Artefacts</a>
+          <a class="btn ghost" href="docs/Christoper Lasam Resume.pdf" download>Download Resume</a>
+        </div>
+      </div>
+      <div class="hero-visual" role="presentation" aria-hidden="true"></div>
+    </div>
+  </header>
+
+  <main class="content">
+    <section class="panel" id="intro-video">
+      <div class="panel-head">
+        <div>
+          <p class="eyebrow">Introduction</p>
+          <h2>Quick overview</h2>
+          <p class="lede">A short video walkthrough of who I am and what I build.</p>
+        </div>
+      </div>
+      <div class="video-wrapper" aria-label="Introduction video">
+        <video src="videos/introduction.mp4" controls playsinline preload="metadata"></video>
+      </div>
+    </section>
+
+    <section class="panel" id="projects">
+      <div class="panel-head">
+        <div>
+          <p class="eyebrow">Featured work</p>
+          <h2>Artefacts</h2>
+          <p class="lede">Projects that trace my learning journey in HTML, CSS, UX, and responsive design.</p>
+        </div>
+        <a class="text-link" href="contact.html">Need something built? Let's talk.</a>
+      </div>
+
+      <div class="grid">
+        <article class="card">
+          <p class="pill">Hackathon</p>
+          <h3>Street Aid (Leaflet + Supabase)</h3>
+          <p>24-hour build to map shelters and aid in Calgary with live markers, auth, and continuous deploy.</p>
+          <div class="meta">Skills: Leaflet, Supabase, API integration, AWS Amplify</div>
+          <a class="btn inline" href="artefact1.html">Read summary</a>
+        </article>
+
+        <article class="card">
+          <p class="pill">Game Dev</p>
+          <h3>Space Puzzle (Pygame)</h3>
+          <p>2D space puzzle game with smooth controls, collision detection, and win/lose states.</p>
+          <div class="meta">Skills: Pygame loop, input handling, collision tuning</div>
+          <a class="btn inline" href="artefact2.html">Read summary</a>
+        </article>
+
+        <article class="card">
+          <p class="pill">Content Site</p>
+          <h3>Seals & Sables Facts</h3>
+          <p>Wildlife facts page comparing seals and sables with mirrored sections and accessible typography.</p>
+          <div class="meta">Skills: Semantic HTML, typography, information design</div>
+          <a class="btn inline" href="artefact3.html">Read summary</a>
+        </article>
+
+        <article class="card">
+          <p class="pill">Board Game</p>
+          <h3>Snakes & Ladders</h3>
+          <p>Custom board layout, rules, and playtested pacing for a fast, fair Snakes & Ladders session.</p>
+          <div class="meta">Skills: Game design, playtesting, visual layout</div>
+          <a class="btn inline" href="artefact4.html">Read summary</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="panel" id="hobbies">
+      <div class="panel-head">
+        <div>
+          <p class="eyebrow">Beyond the screen</p>
+          <h2>Interests & Inspiration</h2>
+          <p class="lede">Space, art, and volleyball keep me curious, collaborative, and ready to solve problems.</p>
+        </div>
+      </div>
+      <div class="grid two">
+        <article class="card">
+          <h3>Space + Tech</h3>
+          <p>Inspired by space exploration, I like to model UIs as control panels with clear hierarchies and mission-driven goals.</p>
+        </article>
+        <article class="card">
+          <h3>Art + Illustration</h3>
+          <p>Anime-style digital art trains my eye for color palettes, lighting, and visual consistency that I bring into UI work.</p>
+        </article>
+        <article class="card">
+          <h3>Volleyball</h3>
+          <p>Team sports sharpen communication and quick decision-making - skills that translate directly to collaborative dev work.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="panel" id="resume">
+      <div class="panel-head">
+        <div>
+          <p class="eyebrow">Skills snapshot</p>
+          <h2>Resume</h2>
+          <p class="lede">Core tools and concepts I use to ship accessible, responsive web pages.</p>
+        </div>
+        <a class="btn ghost" href="docs/Christoper Lasam Resume.pdf" download>Download PDF</a>
+      </div>
+      <ul class="skill-list">
+        <li>HTML5 + CSS3 (Flexbox, Grid, Forms)</li>
+        <li>Responsive design and breakpoints</li>
+        <li>Basic JavaScript & DOM interactions</li>
+        <li>Design tokens, color and spacing scales</li>
+        <li>Git, GitHub, and collaborative workflow</li>
+        <li>Accessibility considerations (labels, contrast, keyboard focus)</li>
+      </ul>
+    </section>
+
+    <section class="panel" id="contact">
+      <div class="panel-head">
+        <div>
+          <p class="eyebrow">Say hello</p>
+          <h2>Contact</h2>
+          <p class="lede">Have feedback or a project idea? Send me a note.</p>
+        </div>
+        <a class="text-link" href="contact.html">Open contact page</a>
+      </div>
+      <form class="contact-form">
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" required placeholder="Your name">
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required placeholder="you@example.com">
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" required placeholder="What would you like to build?"></textarea>
+
+        <button type="submit" class="btn primary full">Send message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2025 Christoper Lasam | Web I: Client Development</p>
+    <a class="text-link" href="#top">Back to top</a>
+  </footer>
+</body>
+</html>
